@@ -29,6 +29,14 @@ public abstract class Customer {
         return username;
     }
 
+    public String getPassword() {
+        return password;
+    }
+
+    public void setAddress(String address) {
+        this.address = address;
+    }
+
     // Each subclass returns the right name (full name or company name).
     public abstract String getDisplayName();
 
@@ -71,10 +79,4 @@ public abstract class Customer {
         return hasSavings && hasInvestment;
     }
 
-    public void printAccounts() {
-        System.out.println("Accounts for " + getDisplayName() + ":");
-        for (int i = 0; i < accounts.size(); i++) {
-            System.out.println("  " + accounts.get(i));
-        }
-    }
 }
